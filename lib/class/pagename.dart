@@ -1,0 +1,44 @@
+class Pagename {
+  
+  static const String login = "/login";
+  static const String signin = "/signin";
+  static const String verifycodesignin = "/verifycodesignin";
+  static const String checkemail = "/checkemail";
+  static const String verifycoderforgetpassword = "/verifycodeforgetpassword";
+  static const String restpassword = "/restpassword";
+  static const String home = "/home";
+  static const String creatstroe = "/creatstore";
+  static const String showstore = "/showstore";
+  static const String viewproducation = "/viewproducation";
+  static const String addproducation = "/addproducation";
+  static const String updateproducation = "/updateproducation";
+  static const String updatestore = "/updatestore";
+  static const String test = "/test";
+  static const String viewstore = "/viewstore";
+  static const String productionview = "/productionview";
+  static const String productiondetails = "/productiondetails";
+  static const String detailsuser = "/detailsuser";
+  static const String billbuyer = "/billbuyer";
+  static const String billseller = "/billseller";
+  static const String language = "/language";
+  static const String archieveseller = "/archieveseller";
+  static const String archievebuyer = "/archievebuyer";
+  static const String favourite = "/favourite";
+  static const String profile = "/profile";
+  static const String setting = "/setting";
+  static const String offer = "/offer";
+  static const String addData = "/addData";
+  static const String homescreen = "/homescreen";
+  static const String onbording = "/onbording";
+  static const String storefollow = "/storefollow";
+  static const String addDiscount = "/addDiscount";
+  static const String chatpage = "/chatpage";
+  static const String chatpageuser = "/chatpageuser";
+  static const String changeNumberPay = "/changeNumberPay";
+  static const String excommession = "/excommession";
+  static const String firstpage = "/firstpage";
+  static const String mainpage = "/mainpage";
+  static const String colthesuse = "/clothesuse";
+  static const String addusedclothes = "/addusedclothes";
+  static const String personusedcloth = "/personusedcloth";
+}
